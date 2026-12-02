@@ -1977,3 +1977,69 @@ button {
   }
 }
 
+
+/* ==========================================
+   GALENA — EQUIPE COM TRÊS PROFISSIONAIS
+========================================== */
+
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.equipe-grid .medico {
+  min-width: 0;
+}
+
+.equipe-grid .medico-foto {
+  height: 340px;
+}
+
+.equipe-grid .medico-informacoes {
+  padding: 27px 25px 30px;
+}
+
+.equipe-grid .medico-informacoes h3 {
+  min-height: 55px;
+  font-size: 19px;
+}
+
+.equipe-grid .medico-servicos {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e5ebf1;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+  .equipe-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 700px;
+    gap: 22px;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .equipe-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    gap: 25px;
+  }
+
+  .equipe-grid .medico-foto {
+    height: 340px;
+  }
+
+  .equipe-grid .medico-informacoes {
+    padding: 25px;
+  }
+}
+
